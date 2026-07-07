@@ -1,0 +1,26 @@
+{
+  "collapse-filter": false,
+  "search": "path:02-Tech-Trees -path:Starter-Trees",
+  "showTags": false,
+  "showAttachments": false,
+  "hideUnresolved": false,
+  "showOrphans": true,
+  "collapse-color-groups": false,
+  "colorGroups": [
+    { "query": "[\"status\":\"passed\"]", "color": { "a": 1, "rgb": 5025616 } },
+    { "query": "[\"status\":\"in-progress\"]", "color": { "a": 1, "rgb": 16761095 } },
+    { "query": "[\"status\":\"available\"]", "color": { "a": 1, "rgb": 2201331 } },
+    { "query": "[\"status\":\"locked\"]", "color": { "a": 1, "rgb": 10395294 } }
+  ],
+  "collapse-display": false,
+  "showArrow": true,
+  "textFadeMultiplier": 0,
+  "nodeSizeMultiplier": 1.2,
+  "lineSizeMultiplier": 1,
+  "collapse-forces": false,
+  "centerStrength": 0.4,
+  "repelStrength": 12,
+  "linkStrength": 1,
+  "linkDistance": 180,
+  "scale": 0.6
+}
